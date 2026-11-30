@@ -1,0 +1,10 @@
+.DS_Store
+.CFUserTextEncoding
+
+.vscode/
+.idea/
+
+.cache/
+.claude/
+.codex/
+.gemini/
